@@ -1,4 +1,4 @@
-Welcome to the BlueberryCake wiki!
+#Welcome to the BlueberryCake wiki!
 
 ###How it was all set up:
 * IntelliJ Idea IDE with cucumber and gherkin plugins
