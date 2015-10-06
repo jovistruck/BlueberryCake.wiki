@@ -8,12 +8,12 @@ How I set it all up:
 * Link the feature file steps to use the Rest Methods.
 * Add the RunCukes as per https://github.com/cucumber/cucumber-java-skeleton/blob/master/src/test/java/skeleton/RunCukesTest.java
 
- @RunWith(Cucumber.class)
- @CucumberOptions(strict = true, plugin = {"pretty", "json:build/reports/cucumber.json", "html:build/reports/"},
-        features = "classpath:features"
- )
- public class RunCukesTest {
- }
+>  @RunWith(Cucumber.class)
+>  @CucumberOptions(strict = true, plugin = {"pretty", "json:build/reports/cucumber.json", "html:build/reports/"},
+>         features = "classpath:features"
+>  )
+>  public class RunCukesTest {
+>  }
 
 
 
