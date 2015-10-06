@@ -1,6 +1,6 @@
 Welcome to the BlueberryCake wiki!
 
-How I set it all up:
+###How I set it all up:
 * IntelliJ Idea IDE with cucumber and gherkin plugins
 * New Gradle Java Project in IntelliJ
 * Create a common methods file under src/test/java/ calles StepBase. This will contain general REST API calls (GET,PUT,POST etc). 
